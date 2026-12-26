@@ -1,6 +1,6 @@
 # DISCONTINUED
 
-Please see [NewsSharp](https://gchristensen.github.io/newssharp).
+Please see [NewsSharp](https://gchristensen.github.io/NewsSharp).
 
 # NewsBlurMod
 
